@@ -1,0 +1,13 @@
+schema_version = 2
+
+[soc]
+name = "sm8250"
+description = "Qualcomm SM8250 (kona)"
+# Hardware data source: the flattened device tree of the OnePlus 8 Pro IN2020
+# (/sys/firmware/fdt, dumped with root), plus sysfs probes of the running kernel.
+# The vendor DT source is not published for this board, so the dump is the record.
+source_repository = "https://github.com/UniXNU/UniXNU-sm8250-common"
+source_revision = "REQUIRED_SOC_COMMIT"
+
+[components]
+include = []
